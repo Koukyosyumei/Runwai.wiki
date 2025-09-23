@@ -10,6 +10,8 @@ Welcome to the Runwai wiki!
 - [Verifying Jolt zkVM Lookup Semantics](https://eprint.iacr.org/2024/1841)
 - [A Parameterized Framework for the Formal Verification of Zero-Knowledge Virtual Machines](https://dl.acm.org/doi/abs/10.1145/3689491.3689966)
 - [A verified algebraic representation of cairo program execution](https://dl.acm.org/doi/abs/10.1145/3497775.3503675)
+- [OPENVM WHITEPAPER](https://openvm.dev/whitepaper.pdf)
+- [SP1 Technical Whitepaper](https://drive.google.com/file/d/1aTCELr2b2Kc1NS-wZ0YYLKdw1Y2HcLTr/view)
 
 ### Related Blogs
 
