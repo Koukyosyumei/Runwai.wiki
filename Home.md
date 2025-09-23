@@ -2,6 +2,10 @@ Welcome to the Runwai wiki!
 
 ## Resource
 
+### Lean4
+
+- https://lean-lang.org/theorem_proving_in_lean4/
+
 ### Related Papers
 
 - [Certifying zero-knowledge circuits with refinement types](https://ieeexplore.ieee.org/abstract/document/10646715/)
