@@ -2,6 +2,13 @@ Welcome to the Runwai wiki!
 
 ## Resource
 
+### Related Papers
+
+- [Zero Knowledge Virtual Machine step by step](https://eprint.iacr.org/2023/1032)
+- [Verifying Jolt zkVM Lookup Semantics](https://eprint.iacr.org/2024/1841)
+- [A Parameterized Framework for the Formal Verification of Zero-Knowledge Virtual Machines](https://dl.acm.org/doi/abs/10.1145/3689491.3689966)
+- [A verified algebraic representation of cairo program execution](https://dl.acm.org/doi/abs/10.1145/3497775.3503675)
+
 ### Real-World zkVMs using Plonky3
 
 - [sp1](https://github.com/succinctlabs/sp1)
