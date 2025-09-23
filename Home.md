@@ -4,6 +4,8 @@ Welcome to the Runwai wiki!
 
 ### Related Papers
 
+- [Certifying zero-knowledge circuits with refinement types](https://ieeexplore.ieee.org/abstract/document/10646715/)
+- [Automated Soundness and Completeness Vetting of Polygon zkEVM](https://www.usenix.org/conference/usenixsecurity25/presentation/peng-xinghao)
 - [Zero Knowledge Virtual Machine step by step](https://eprint.iacr.org/2023/1032)
 - [Verifying Jolt zkVM Lookup Semantics](https://eprint.iacr.org/2024/1841)
 - [A Parameterized Framework for the Formal Verification of Zero-Knowledge Virtual Machines](https://dl.acm.org/doi/abs/10.1145/3689491.3689966)
