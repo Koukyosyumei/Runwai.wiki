@@ -23,7 +23,7 @@ Welcome to the Runwai wiki!
 
 - [How a ZKVM Works](https://rareskills.io/post/zkvm) ★
 - [Introducing clean, a formal verification DSL for ZK circuits in Lean4](https://blog.zksecurity.xyz/posts/clean/)
-- [Proof-of-Concept Formal Verification of SP1 zk chips](https://www.nethermind.io/blog/proof-of-concept-formal-verification-of-sp1-zk-chips)
+- [Proof-of-Concept Formal Verification of SP1 zk chips](https://www.nethermind.io/blog/proof-of-concept-formal-verification-of-sp1-zk-chips) ★
 - [Formal Verification of zkWasm](https://zkproof.org/wp-content/uploads/2024/11/Formal-Verification-of-zkWasm.pdf)
 - [Zero Knowledge Proof — Introduction to SP1 zkVM Source Code](https://trapdoortech.medium.com/zero-knowledge-proof-introduction-to-sp1-zkvm-source-code-d26f88f90ce4)
 - [AIR-ICICLE : Plonky3 on ICICLE, part 1](https://hackmd.io/@Ingonyama/air-icicle)
