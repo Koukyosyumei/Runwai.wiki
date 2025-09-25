@@ -17,7 +17,7 @@ Welcome to the Runwai wiki!
 - [A verified algebraic representation of cairo program execution](https://dl.acm.org/doi/abs/10.1145/3497775.3503675)
 - [OPENVM WHITEPAPER](https://openvm.dev/whitepaper.pdf)
 - [SP1 Technical Whitepaper](https://drive.google.com/file/d/1aTCELr2b2Kc1NS-wZ0YYLKdw1Y2HcLTr/view)
-- [Refinement types: A tutorial](https://www.nowpublishers.com/article/Details/PGL-032)
+- [Refinement types: A tutorial](https://arxiv.org/abs/2010.07763)
 
 ### Related Blogs
 
