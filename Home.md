@@ -5,23 +5,23 @@ Welcome to the Runwai wiki!
 ### Lean4
 
 - https://lean-lang.org/theorem_proving_in_lean4/
-- https://adam.math.hhu.de/#/
+- https://adam.math.hhu.de/#/ ★
 
 ### Related Papers
 
-- [Certifying zero-knowledge circuits with refinement types](https://ieeexplore.ieee.org/abstract/document/10646715/)
+- [Certifying zero-knowledge circuits with refinement types](https://ieeexplore.ieee.org/abstract/document/10646715/) ★
 - [Automated Soundness and Completeness Vetting of Polygon zkEVM](https://www.usenix.org/conference/usenixsecurity25/presentation/peng-xinghao)
 - [Zero Knowledge Virtual Machine step by step](https://eprint.iacr.org/2023/1032)
 - [Verifying Jolt zkVM Lookup Semantics](https://eprint.iacr.org/2024/1841)
 - [A Parameterized Framework for the Formal Verification of Zero-Knowledge Virtual Machines](https://dl.acm.org/doi/abs/10.1145/3689491.3689966)
 - [A verified algebraic representation of cairo program execution](https://dl.acm.org/doi/abs/10.1145/3497775.3503675)
-- [OPENVM WHITEPAPER](https://openvm.dev/whitepaper.pdf)
-- [SP1 Technical Whitepaper](https://drive.google.com/file/d/1aTCELr2b2Kc1NS-wZ0YYLKdw1Y2HcLTr/view)
+- [OPENVM WHITEPAPER](https://openvm.dev/whitepaper.pdf) ★
+- [SP1 Technical Whitepaper](https://drive.google.com/file/d/1aTCELr2b2Kc1NS-wZ0YYLKdw1Y2HcLTr/view) ★
 - [Refinement types: A tutorial](https://arxiv.org/abs/2010.07763)
 
 ### Related Blogs
 
-- [How a ZKVM Works](https://rareskills.io/post/zkvm)
+- [How a ZKVM Works](https://rareskills.io/post/zkvm) ★
 - [Introducing clean, a formal verification DSL for ZK circuits in Lean4](https://blog.zksecurity.xyz/posts/clean/)
 - [Proof-of-Concept Formal Verification of SP1 zk chips](https://www.nethermind.io/blog/proof-of-concept-formal-verification-of-sp1-zk-chips)
 - [Formal Verification of zkWasm](https://zkproof.org/wp-content/uploads/2024/11/Formal-Verification-of-zkWasm.pdf)
