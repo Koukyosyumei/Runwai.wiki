@@ -17,6 +17,7 @@ Welcome to the Runwai wiki!
 - [A verified algebraic representation of cairo program execution](https://dl.acm.org/doi/abs/10.1145/3497775.3503675)
 - [OPENVM WHITEPAPER](https://openvm.dev/whitepaper.pdf) ★
 - [SP1 Technical Whitepaper](https://drive.google.com/file/d/1aTCELr2b2Kc1NS-wZ0YYLKdw1Y2HcLTr/view) ★
+- [Valida ISA Spec, version 1.0: A zk-Optimized Instruction Set Architecture](https://scholar.google.com/scholar?cluster=12991048975457036302&hl=en&as_sdt=5,33&sciodt=0,33)
 - [Refinement types: A tutorial](https://arxiv.org/abs/2010.07763)
 
 ### Related Blogs
