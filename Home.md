@@ -28,6 +28,7 @@ Welcome to the Runwai wiki!
 - [Formal Verification of zkWasm](https://zkproof.org/wp-content/uploads/2024/11/Formal-Verification-of-zkWasm.pdf)
 - [Zero Knowledge Proof — Introduction to SP1 zkVM Source Code](https://trapdoortech.medium.com/zero-knowledge-proof-introduction-to-sp1-zkvm-source-code-d26f88f90ce4)
 - [AIR-ICICLE : Plonky3 on ICICLE, part 1](https://hackmd.io/@Ingonyama/air-icicle)
+- [Breaking Down Proof Construction in Plonky3: The Fibonacci Example Unveiled](https://www.certik.com/resources/blog/breaking-down-proof-construction-in-plonky3-the-fibonacci-example-unveiled)
 
 ### Real-World zkVMs using Plonky3
 
