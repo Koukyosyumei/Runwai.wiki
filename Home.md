@@ -6,6 +6,7 @@ Welcome to the Runwai wiki!
 
 - https://lean-lang.org/theorem_proving_in_lean4/
 - https://adam.math.hhu.de/#/ ★
+- https://lean-lang.org/doc/reference/latest/
 
 ### Related Papers
 
